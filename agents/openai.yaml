@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adjust Android App Setup"
+  short_description: "Create and check Adjust Android app setup"
+  default_prompt: "Use $adjust-android-app-setup to configure an Adjust Android app from a package name and product number."
